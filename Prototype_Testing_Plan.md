@@ -9,13 +9,15 @@ Make sure the core functions and interactions such as recognition, labeling mani
 4) **Drag-and-Drop to vocabulary library**
 
 ## Assumptions
-1, User expect feedback label overlay in <2s after pointing camera at an object
-2, Pinch gesture for zooming in or out is instantly discoverable
-3, Animated stroke cues and feedback improve recalling
-4, Clearly presenting the drag-and-drop features
+1, User expect feedback label overlay in <2s after pointing camera at an object<br>
+2, Pinch gesture for zooming in or out is instantly discoverable<br>
+3, Animated stroke cues and feedback improve recalling<br>
+4, Clearly presenting the drag-and-drop features<br>
 
 ## Low-fi testing 
-(Week 2 Studio)
+### Week 2 Studio Simplified Guideline
+<img width="722" height="688" alt="Screenshot 2025-08-13 at 4 19 37 PM" src="https://github.com/user-attachments/assets/cbfab36a-7a1f-4954-aa50-764280208b2b" />
+
 1) Camera → object  
 ![IMG_9402](https://github.com/user-attachments/assets/d8987526-519a-44b4-a3f3-b801c6734bc8)
 2) Label appears (TC + pinyin + EN)  
@@ -33,4 +35,22 @@ Make sure the core functions and interactions such as recognition, labeling mani
 ![IMG_9410](https://github.com/user-attachments/assets/21e80719-0e9d-4704-bdb6-a4d625d4e56a)
 6) Cultural story card
 <img width="307" height="459" alt="Screenshot 2025-08-13 at 3 13 07 PM" src="https://github.com/user-attachments/assets/cd1f089d-796a-49c2-9bfc-78c80270b266" />
+
+## Initial Testing Plan
+### A) Interaction & Features to test
+1. Recognition → Label overlay<br>
+2. Label manipulation<br>
+3. Copying Stroke guiding<br>
+4. Mini Quiz<br>
+5. Drag-And-Drop to Vocabulary Library<br>
+
+### B)Assumptions
+A1. Latency: Users expect the label will appear ≤2.0 s after pointing
+A2. Discoverability: Zoom-in/ out is clear and understandable 
+A3. Readability: After label overlaid, user can read the Chinese word and try to pronounce without clutter at certain distance
+A4. Library: Drag-And-Drop is visible and clear for user to process without instruction
+
+### C) Data Collection
+
+
 
