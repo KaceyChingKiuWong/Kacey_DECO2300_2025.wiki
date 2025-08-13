@@ -39,12 +39,12 @@ This is a productivity tool/ app that promote Cantonese by scanning real-world o
   <tr>
     <td>Mini Quiz</td>
     <td>Tests recognition and writing skills</td>
-    <td>Tap label to start quiz; complete by multiple choice or handwriting</td>
+    <td>Zoom-in to start quiz; complete by hand gesture to copy handwriting</td>
   </tr>
   <tr style="background-color:#f2f2f2;">
     <td>Cultural Story</td>
     <td>Provides historical or idiomatic context</td>
-    <td>Tap "More Info" on label to read/listen to story</td>
+    <td>Enter vocabulary library and swipe-right of the word </td>
   </tr>
   <tr>
     <td>Vocabulary Library</td>
@@ -68,10 +68,6 @@ This is a productivity tool/ app that promote Cantonese by scanning real-world o
 - **Goal:** Internalise correct stroke sequence
 - **Flow:** “Copy Stroke” → trace strokes → get per‑stroke feedback
 
-## T4 — Micro‑quiz for reinforcement
-- **Goal:** Check comprehension for revision
-- **Flow:** Enter vocab library → 
-
-## T5 — Cultural context on demand
+## T4 — Cultural context on demand
 - **Goal:** Motivate learning through cultural relevance.
-- **Flow:** Tap the word → read or listen to 15–30 sec story.
+- **Flow:** Swipe-right the word → read or listen to 15–30 sec story.
