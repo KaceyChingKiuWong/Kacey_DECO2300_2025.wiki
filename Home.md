@@ -53,3 +53,25 @@ This is a productivity tool/ app that promote Cantonese by scanning real-world o
   </tr>
 </table>
 <br>
+
+# Aim & Goal (3 or more required)
+
+## T1 — Learn object vocabulary 
+- **Goal:** Quickly bind a real-world object to its Cantonese label and tone
+- **Flow:** Point camera → recognise object → label appears → hear audio → add to library
+
+## T2 — Inspect and adjust labels spatially
+- **Goal:** Read Cantonese pinyin clearly without visual clutter
+- **Flow:** Pinch to zoom label → Pronounce the word
+
+## T3 — Practise stroke order
+- **Goal:** Internalise correct stroke sequence
+- **Flow:** “Copy Stroke” → trace strokes → get per‑stroke feedback
+
+## T4 — Micro‑quiz for reinforcement
+- **Goal:** Check comprehension for revision
+- **Flow:** Enter vocab library → 
+
+## T5 — Cultural context on demand
+- **Goal:** Motivate learning through cultural relevance.
+- **Flow:** Tap the word → read or listen to 15–30 sec story.
